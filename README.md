@@ -89,3 +89,7 @@ and redirect URLs, is in [docs/setup.md](docs/setup.md).
 | `npm run start` | Serve the production build |
 | `npm run lint` | Run ESLint |
 | `npx tsx scripts/test-recurrence.ts` | Print a sanity check of the recurrence date math |
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
